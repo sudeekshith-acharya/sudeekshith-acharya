@@ -10,6 +10,7 @@ Thirthahalli, Shivamogga, Karnataka.
 - **[Shadow for Android](https://github.com/sudeekshith-acharya/shadow-assistant)** - a voice assistant for Android that talks back. Free Gemini or Groq keys, offline commands for the basics, Kotlin with Jetpack Compose.
 - **[SQL injection demo](https://github.com/sudeekshith-acharya/sql-injection-demo)** - a local Python and SQLite simulation that puts unsafe string interpolation next to parameterized queries, with automated tests and zero dependencies.
 - **[log-lens](https://github.com/sudeekshith-acharya/log-lens)** - a small Python command line tool that reads a web server access log and reports the traffic, the 404s and the addresses that look like scanners. Standard library only, with tests.
+- **[link-check](https://github.com/sudeekshith-acharya/link-check)** - a Python command line tool that checks a list of URLs and reports the broken ones, with the status code and the address each link finally lands on. Standard library only, with tests.
 - **[ApexPlanet internship: web app pentesting](https://github.com/sudeekshith-acharya/Intern-with-apexplanet)** - cybersecurity and ethical hacking internship, Aug-Sep 2026. Penetration testing on DVWA: SQL injection, XSS, file inclusion, CSRF, security headers, written up in a 40-page findings report.
 
 ## About
