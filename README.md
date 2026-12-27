@@ -6,10 +6,10 @@ Thirthahalli, Shivamogga, Karnataka.
 
 ## Selected work
 
-- **[Shadow: voice AI agent](https://github.com/acharyasudeekshith18-boop/shadow-ai-agent)** - a free, open-source voice agent that runs in the browser. Gemini, Groq and Ollama function calling, 14 tools, memory, installable PWA. JavaScript.
-- **[Shadow for Android](https://github.com/acharyasudeekshith18-boop/shadow-assistant)** - a voice assistant for Android that talks back. Free Gemini or Groq keys, offline commands for the basics, Kotlin with Jetpack Compose.
-- **[SQL injection demo](https://github.com/acharyasudeekshith18-boop/sql-injection-demo)** - a local Python and SQLite simulation that puts unsafe string interpolation next to parameterized queries, with automated tests and zero dependencies.
-- **[ApexPlanet internship: web app pentesting](https://github.com/acharyasudeekshith18-boop/Intern-with-apexplanet)** - cybersecurity and ethical hacking internship, Aug-Sep 2026. Penetration testing on DVWA: SQL injection, XSS, file inclusion, CSRF, security headers, written up in a 40-page findings report.
+- **[Shadow: voice AI agent](https://github.com/sudeekshith-acharya/shadow-ai-agent)** - a free, open-source voice agent that runs in the browser. Gemini, Groq and Ollama function calling, 14 tools, memory, installable PWA. JavaScript.
+- **[Shadow for Android](https://github.com/sudeekshith-acharya/shadow-assistant)** - a voice assistant for Android that talks back. Free Gemini or Groq keys, offline commands for the basics, Kotlin with Jetpack Compose.
+- **[SQL injection demo](https://github.com/sudeekshith-acharya/sql-injection-demo)** - a local Python and SQLite simulation that puts unsafe string interpolation next to parameterized queries, with automated tests and zero dependencies.
+- **[ApexPlanet internship: web app pentesting](https://github.com/sudeekshith-acharya/Intern-with-apexplanet)** - cybersecurity and ethical hacking internship, Aug-Sep 2026. Penetration testing on DVWA: SQL injection, XSS, file inclusion, CSRF, security headers, written up in a 40-page findings report.
 
 ## About
 
@@ -20,4 +20,4 @@ I'm finishing a Bachelor of Computer Applications at Government First Grade Coll
 - Languages: C, Python, HTML
 - Tools: Git and GitHub, SQLite, Burp Suite basics, Nmap, Wireshark
 
-Portfolio: [acharyasudeekshith18-boop.github.io](https://acharyasudeekshith18-boop.github.io/) - Email: acharyasudeekshith18@gmail.com
+Portfolio: [sudeekshith-acharya.github.io](https://sudeekshith-acharya.github.io/) - Email: acharyasudeekshith18@gmail.com
