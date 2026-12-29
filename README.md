@@ -12,6 +12,7 @@ Thirthahalli, Shivamogga, Karnataka.
 - **[log-lens](https://github.com/sudeekshith-acharya/log-lens)** - a small Python command line tool that reads a web server access log and reports the traffic, the 404s and the addresses that look like scanners. Standard library only, with tests.
 - **[link-check](https://github.com/sudeekshith-acharya/link-check)** - a Python command line tool that checks a list of URLs and reports the broken ones, with the status code and the address each link finally lands on. Standard library only, with tests.
 - **[bike-gearing](https://github.com/sudeekshith-acharya/bike-gearing)** - a page that works out road speed in every gear from the tyre size, primary reduction, sprocket teeth and gearbox ratios, with a chart and 14 tests. HTML, CSS and JavaScript.
+- **[service-log](https://github.com/sudeekshith-acharya/service-log)** - a small JSON API for a vehicle service log: what each service cost, cost per kilometre and when the next one is due. Python standard library only (http.server, sqlite3), with 25 tests.
 - **[ApexPlanet internship: web app pentesting](https://github.com/sudeekshith-acharya/Intern-with-apexplanet)** - cybersecurity and ethical hacking internship, Aug-Sep 2026. Penetration testing on DVWA: SQL injection, XSS, file inclusion, CSRF, security headers, written up in a 40-page findings report.
 
 ## About
